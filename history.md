@@ -1,6 +1,4 @@
-Our main visionontv site (running for 10 years) has generated many millions of downloads and video views for other video account holders vie RSS, embeds and playlists, we have no way to messer this directly.
-
-The early part of the project was based on RSS we generated many millions of video downloads and views, but we had no way to reliably messier these. Here is a old post with some stats from those early days http://beyondtv.blogspot.co.uk/2008/09/over-2-million-views-on-votv-this-year.html
+Our main visionontv site (running for 10 years) has generated many millions of downloads and video views for other video account holders vie RSS, embeds and playlists. The early part of the project was based on RSS we generated many millions of video downloads and views, but we had no way to reliably messier these. Here is a old post with some stats from those early days http://beyondtv.blogspot.co.uk/2008/09/over-2-million-views-on-votv-this-year.html
 
 We have generated over 30 million video views on 9 video streaming sites, the top 3 are undercurrents were we posted most videos for the first years https://www.youtube.com/user/undercurrentspaulo/about 24,653,171 views, visionontv https://www.youtube.com/user/visionontv/about which we gradually moved to 2-3 years into the project 4,829,654 and blip which has since disappeared had more than 1.2 million views. The rest had around 2 million video views between them.
 
