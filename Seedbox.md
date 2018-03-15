@@ -1,3 +1,8 @@
+### UPDATE
+They only use torrents for the downloading and webRT for streaming so this make scaling more complex...
+
+--------------------------------
+
 Seeding video on the #openweb
 
 We are #rebooting the #openweb side of http://visionon.tv project based on https://github.com/Chocobozzz/PeerTube/wiki in early/middle of April.
