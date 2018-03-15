@@ -9,9 +9,7 @@ We have produced over 1000 original video reports and studio shows at hundreds o
 Currently we are running 5 servers and hosting 14 websites.
 
 
-http://pculture.org/pcf-projects
-
-http://www.getmiro.com/Groovymovie
+**LINK for images and factoids**
 
 http://2.bp.blogspot.com/_hMizEm78dXU/R5FcMA369EI/AAAAAAAAADI/KHXbeHkot7c/s1600-h/Untitled-1.jpg we never beleved in the #dotcons
 
@@ -30,3 +28,8 @@ Supporting leagl campines http://beyondtv.blogspot.co.uk/2010/01/film-that-helpe
 
 land reclemation http://beyondtv.blogspot.co.uk/2010/05/what-is-democracy-village.html
 http://hamishcampbell.com/en/home/-/blogs/balcombe-protection-camp-has-a-working-solar-power-station?p_p_auth=OC3WTAsy&utm_content=bufferc4f14&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer
+
+
+http://pculture.org/pcf-projects
+
+http://www.getmiro.com/
