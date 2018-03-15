@@ -2,7 +2,7 @@ A bit of history:
 
 Our main visionontv site (running for 10 years) has generated many millions of downloads and video views for other video account holders vie RSS, torrents, embeds and playlists. The early part of the project was based on RSS/peer2peer were its difficult to get hard figurers.  
 
-We can count the views on our secondary target the mainstream social networks. Have generated over 32 million video views on 9 video streaming sites, the top 3 are [undercurrents](https://www.youtube.com/user/undercurrentspaulo/about 24,653,171 views) were we posted all the videos for the first years, then the newer [visionOntv](https://www.youtube.com/user/visionontv/about) which we gradually moved to 2-3 years into the project 4,829,654 views and blip our main hosting site which has since disappeared had more than 1.2 million views. The rest had around 2 million video views between them.
+We can count the views on our secondary target the mainstream social networks. Have generated over 32 million video views on 9 video streaming sites, the top 3 are [undercurrents](https://www.youtube.com/user/undercurrentspaulo/about) 24,653,171 views were we posted all the videos for the first years, then the newer [visionOntv](https://www.youtube.com/user/visionontv/about) which we gradually moved to 2-3 years into the project 4,829,654 views and blip our main hosting site which has since disappeared had more than 1.2 million views. The rest had around 2 million video views between them.
 
 We have produced over 1000 original video reports and studio shows at hundreds of venues in support of campaigning groups. Run nearly 100 free training workshop on how to be a grassroots video journalist. Facilitated live streaming at conferences and events. 
 
