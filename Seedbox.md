@@ -15,7 +15,7 @@ Basically:
 
 * A low power computer (raspberry pie, old laptop, desktop)
 * With a big external usb HD
-* Running a torrent app configured to pull the video files down from the visionontv server(ver RSS) and seed them.
+* Running a webRTC torrent app (vuze would work) configured to pull the video files down from the visionontv server(ver RSS) and seed them.
 * This APP can be rate limited depending on your internet connection to stop your ISP complaining.
 * Then this is left online and dues its thing, you become a core part of the #openweb and OMN
 
