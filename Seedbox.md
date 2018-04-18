@@ -1,4 +1,12 @@
-### UPDATE
+#### UPDATE
+The peertube crew have implements RSS so can do seedboxes https://github.com/Chocobozzz/PeerTube/pull/500
+ideas for doing this please 
+
+I have found a test way using vuze https://wiki.vuze.com/w/WebTorrent with a few plug-ins (RSS etc) will role this out as test seedboxes for inital install
+
+Do people have better more #4opens ways to do this, ideas please.
+
+### UPDATE (old)
 They only use torrents for the downloading and webRT for streaming so this make scaling more complex...
 
 --------------------------------
